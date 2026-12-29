@@ -1,0 +1,178 @@
+[
+  {
+    "id": "proj-demo-1",
+    "code": "UFS-2026-MEDAN",
+    "client_name": "Pemerintah Kota Medan / Panitia HUT 436",
+    "client_email": "humas@pemkomedan.go.id",
+    "client_whatsapp": "6281234567890",
+    "title": "Identitas Visual & Master Logo HUT ke-436 Kota Medan",
+    "category": "Brand Identity & Visual Event",
+    "package_name": "Corporate Visual Identity Premium",
+    "price": 4500000,
+    "paid_amount": 2250000,
+    "payment_status": "dp_paid",
+    "stage": 2,
+    "revision_limit": 3,
+    "revisions_used": 1,
+    "created_at": "2026-09-15T09:00:00.000Z",
+    "updated_at": "2026-10-06T14:30:00.000Z",
+    "deadline": "2026-10-20",
+    "master_file_url": "/api/files/ALIF-portfolio/uploads/19f31324-adfb-4340-bda7-7f03326305b6.webp",
+    "master_file_name": "HUT-MEDAN-436-MASTER-KIT.zip",
+    "briefing": {
+      "id": "brief-1",
+      "submitted_at": "2026-09-16T10:15:00.000Z",
+      "brand_name": "HUT ke-436 Kota Medan",
+      "tagline": "Semangat Kolaborasi & Warisan Sejarah yang Berkelanjutan",
+      "style_vibes": [
+        "Modern & Elegan",
+        "Heritage & Sejarah",
+        "Bold & Tegas"
+      ],
+      "primary_colors": [
+        "#1D4A2F",
+        "#F5B301",
+        "#FFFFFF"
+      ],
+      "deliverables": [
+        "Master Logo Vektor (AI, EPS, SVG, PNG)",
+        "Brand Guidelines 32 Halaman (PDF)",
+        "Set Template Banner Spanduk & Umbul-umbul",
+        "Asset Sosmed Feed & Story"
+      ],
+      "target_audience": "Masyarakat luas Kota Medan, instansi pemerintah, dan audiens nasional",
+      "competitors_or_references": "Logo peringatan kota modern dengan sentuhan ornamen Melayu Istana Maimun & Masjid Raya.",
+      "notes": "Tolong pastikan tipografi angka 436 mudah terbaca dari jarak jauh dan memiliki filosofi persatuan multikultural."
+    },
+    "drafts": [
+      {
+        "id": "draft-1",
+        "stage_num": 2,
+        "title": "Eksplorasi Konsep Logo 01 (Varian Monogram Emas)",
+        "url": "/api/files/ALIF-portfolio/uploads/19f31324-adfb-4340-bda7-7f03326305b6.webp",
+        "uploaded_at": "2026-09-28T16:00:00.000Z",
+        "notes": "Konsep memadukan lengkungan atap Istana Maimun ke dalam bentuk angka 4 dan 6.",
+        "status": "approved"
+      },
+      {
+        "id": "draft-2",
+        "stage_num": 2,
+        "title": "Eksplorasi Konsep Logo 02 (Varian Dinamis Hijau Zamrud)",
+        "url": "/api/files/ALIF-portfolio/uploads/0c9ac1ec-7ea4-49c7-af28-b81559ea0ec0.webp",
+        "uploaded_at": "2026-10-02T11:20:00.000Z",
+        "notes": "Konsep visual modern ramah lingkungan dengan aksen gradasi hijau dan emas.",
+        "status": "review"
+      }
+    ],
+    "comments": [
+      {
+        "id": "comm-1",
+        "author": "admin",
+        "author_name": "UnForeSeen Studio (Art Director)",
+        "message": "Halo! Kami telah merampungkan riset filosofi dan 2 eksplorasi konsep awal. Silakan review varian di atas dan berikan tanggapan ya.",
+        "stage_num": 2,
+        "timestamp": "2026-10-02T11:25:00.000Z"
+      },
+      {
+        "id": "comm-2",
+        "author": "client",
+        "author_name": "Panitia HUT Medan",
+        "message": "Konsep 01 sangat kuat! Kami suka perpaduan lengkungan budaya dan kesan megahnya. Bisakah kita uji coba sedikit penebalan garis pada angka 3?",
+        "stage_num": 2,
+        "timestamp": "2026-10-03T08:45:00.000Z"
+      },
+      {
+        "id": "comm-3",
+        "author": "admin",
+        "author_name": "UnForeSeen Studio (Lead Designer)",
+        "message": "Siap, segera kami sesuaikan di sesi revisi 1! Draft revisi akan kami upload sebelum tanggal 10.",
+        "stage_num": 2,
+        "timestamp": "2026-10-03T09:10:00.000Z"
+      }
+    ],
+    "revisions": [
+      {
+        "id": "rev-1",
+        "revision_number": 1,
+        "requested_at": "2026-10-03T08:45:00.000Z",
+        "notes": "Penebalan garis angka 3 dan penyesuaian kontras warna emas pada background terang.",
+        "status": "in_progress"
+      }
+    ]
+  },
+  {
+    "id": "proj-demo-2",
+    "code": "UFS-7892",
+    "client_name": "Radol Gaming Store",
+    "client_email": "radolstore@gmail.com",
+    "client_whatsapp": "6283188412473",
+    "title": "Branding & Motion Ads Campaign Game Store",
+    "category": "Motion & Video",
+    "package_name": "Viral Motion Ads Package",
+    "price": 2650000,
+    "paid_amount": 2650000,
+    "payment_status": "paid",
+    "stage": 5,
+    "revision_limit": 2,
+    "revisions_used": 1,
+    "created_at": "2026-09-20T12:00:00.000Z",
+    "updated_at": "2026-10-05T17:00:00.000Z",
+    "deadline": "2026-10-05",
+    "master_file_url": "/api/files/ALIF-portfolio/uploads/cb667e5b-6c8b-4bcd-be70-8b73c7d81e0a.mp4",
+    "master_file_name": "RADOL-MOTION-ADS-FINAL-4K.zip",
+    "briefing": {
+      "id": "brief-2",
+      "submitted_at": "2026-09-20T13:00:00.000Z",
+      "brand_name": "Radol Store",
+      "tagline": "Limited Gaming Store Terpercaya",
+      "style_vibes": [
+        "Cyber & Gaming",
+        "Hyper Kinetic",
+        "Bold & Punchy"
+      ],
+      "primary_colors": [
+        "#F5B301",
+        "#111827",
+        "#3B82F6"
+      ],
+      "deliverables": [
+        "3 Video Reels 9:16 Resolusi 4K",
+        "Banner Animasi Discord (GIF & MP4)",
+        "Sound Effect & Voiceover Mixing"
+      ],
+      "target_audience": "Gamer Roblox & komunitas Discord usia 15-28 tahun",
+      "competitors_or_references": "Gaya kinetic typography cepat ala channel esports internasional.",
+      "notes": "Fokus pada kecepatan transaksi dan rating 5 bintang toko."
+    },
+    "drafts": [
+      {
+        "id": "draft-201",
+        "stage_num": 4,
+        "title": "Final Render Motion Ads Reel 01 (4K ProRes)",
+        "url": "/api/files/ALIF-portfolio/uploads/6a33e9e0-2337-4363-9835-f96dafabdf85.webp",
+        "uploaded_at": "2026-10-04T15:00:00.000Z",
+        "notes": "Rendering akhir dengan efek sound sync dan hook visual 3 detik awal.",
+        "status": "approved"
+      }
+    ],
+    "comments": [
+      {
+        "id": "comm-201",
+        "author": "client",
+        "author_name": "Radol Store Owner",
+        "message": "Hasilnya keren banget min! Pelunasan sudah kami transfer ya.",
+        "stage_num": 5,
+        "timestamp": "2026-10-05T16:30:00.000Z"
+      },
+      {
+        "id": "comm-202",
+        "author": "admin",
+        "author_name": "UnForeSeen Studio",
+        "message": "Terima kasih banyak! Pembayaran telah diverifikasi lunas. File master kualitas penuh 4K sudah dapat diunduh tanpa watermark.",
+        "stage_num": 5,
+        "timestamp": "2026-10-05T17:00:00.000Z"
+      }
+    ],
+    "revisions": []
+  }
+]

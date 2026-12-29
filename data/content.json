@@ -1,0 +1,1317 @@
+{
+  "content": {
+    "key": "main",
+    "brand": "UnForeSeen Studio",
+    "logo_image": "/api/files/ALIF-portfolio/uploads/b8734911-7e26-4f65-93a9-2c9b1dc8ed1a.webp",
+    "hero_badge": "Hello Guys!",
+    "hero_name": "ALIF H",
+    "hero_line2": "Graphic Designer",
+    "hero_line3": "Based in Indonesia.",
+    "hero_desc": "Seorang Creative Graphic Designer. Menjadi sebuah jembatan dalam kesenjangan antara ide kreatif dan jangkauan bisnis melalui inovasi desain digital yang memadukan analisis data psikologi konsumen dengan sentuhan artistik.saya membangun ekosistem yang meningkatkan konversi dan loyalitas audiens.",
+    "hero_image": "/api/files/ALIF-portfolio/uploads/5f7a22cd-b5ad-411d-84d7-f9af878ed7fb.webp",
+    "about_heading_who": "Who is",
+    "about_heading_name": "ALIF H.",
+    "about_desc": "Saya membantu brand menemukan suara visualnya — dari logo, sistem desain, hingga pengalaman digital yang imersif. Setiap piksel punya tujuan, setiap warna punya cerita.",
+    "about_image": "/api/files/ALIF-portfolio/uploads/5f7a22cd-b5ad-411d-84d7-f9af878ed7fb.webp",
+    "founder_image": "/api/files/ALIF-portfolio/uploads/5f7a22cd-b5ad-411d-84d7-f9af878ed7fb.webp",
+    "whatsapp": "6283188412473",
+    "whatsapp_message": "Halo UnForeSeen Studio, saya tertarik untuk bekerjasama dalam proyek desain!",
+    "marquee": [
+      "Sosmed Campaign",
+      "Company Profile",
+      "Wireframe Design",
+      "Brand Identity",
+      "Commercial Editing",
+      "Merchandise & Label"
+    ],
+    "skills": [
+      "Brand Identity",
+      "Company Profile",
+      "Design System",
+      "Prototype",
+      "Sample Design",
+      "Wireframe Design"
+    ],
+    "stats": [
+      {
+        "value": "80+",
+        "label": "Kampanye Desain Sukses"
+      },
+      {
+        "value": "100%",
+        "label": "Tingkat Kepuasan Klien"
+      },
+      {
+        "value": "1.5M+",
+        "label": "Jangkauan Audiens Sosmed"
+      },
+      {
+        "value": "4.9/5",
+        "label": "Rating Kemitraan Klien"
+      }
+    ],
+    "services": [
+      {
+        "id": "agency-srv-1",
+        "title": "Brand Identity & Design System",
+        "desc": "Konseptualisasi logo master, filosofi visual, palet warna berdaya ingat tinggi, tipografi custom, hingga panduan pedoman merek komprehensif.",
+        "icon": "Palette",
+        "tag": "Core Identity"
+      },
+      {
+        "id": "agency-srv-2",
+        "title": "Sosmed Growth & Viral Content Direction",
+        "desc": "Perancangan template feed Instagram carousels, video reels, short-form visual TikTok, dan thumbnail YouTube click-worthy berkonversi tinggi.",
+        "icon": "Flame",
+        "tag": "Social Media"
+      },
+      {
+        "id": "agency-srv-3",
+        "title": "Wireframing Merchandise Experience",
+        "desc": "Rancangan visual informasi, alur navigasi product, wireframing modern dan prototyping interaktif siap serah-terima pengembang.",
+        "icon": "Layout",
+        "tag": "Digital Product"
+      },
+      {
+        "id": "agency-srv-4",
+        "title": "Motion Graphics & Video Editing",
+        "desc": "Animasi tipografi kinetik, bumper logo dinamis, motion ads untuk promosi kampanye, serta video reel sinematik yang memikat mata.",
+        "icon": "Video",
+        "tag": "Motion & 3D"
+      }
+    ],
+    "social_website": "https://linktr.ee/Senn4FunbyUFS",
+    "social_upwork": "https://fastwork.id/byob/lWOF1x3nZL?openExternalBrowser=1&source=byob",
+    "social_instagram": "https://instagram.com/unforeseen.studioo",
+    "loading_logo": "/api/files/ALIF-portfolio/uploads/df706e02-ef34-4015-afc0-a5b161cf2f2c.webp",
+    "navbar_logo": "/api/files/ALIF-portfolio/uploads/df706e02-ef34-4015-afc0-a5b161cf2f2c.webp",
+    "footer_logo": "/api/files/ALIF-portfolio/uploads/df706e02-ef34-4015-afc0-a5b161cf2f2c.webp"
+  },
+  "portfolio": [
+    {
+      "title": "Konsep Logo Peringatan Ulang Tahun ke-436 Kota Medan",
+      "category": "Design Grafis",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/19f31324-adfb-4340-bda7-7f03326305b6.webp",
+      "videoUrl": "",
+      "description": "Saya mendesain logo ini untuk mewujudkan identitas peringatan ulang tahun ke-436 Medan, dengan tujuan menampilkan warisan yang diwariskan dari generasi ke generasi. Panduan brand 32 halaman: tipografi, warna, dan aturan penggunaan logo.",
+      "order": 1,
+      "id": "0ed013de-9c42-44b2-a68d-7caa6d1a808a",
+      "images": [
+        "/api/files/ALIF-portfolio/uploads/19f31324-adfb-4340-bda7-7f03326305b6.webp",
+        "/api/files/ALIF-portfolio/uploads/0c9ac1ec-7ea4-49c7-af28-b81559ea0ec0.webp",
+        "/api/files/ALIF-portfolio/uploads/55119454-ec8a-4bed-a112-194a47dfe0e0.webp"
+      ]
+    },
+    {
+      "title": "Set Design Print Theater Shades Of Claret",
+      "category": "Design Grafis",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/65634152-62ba-4256-86a8-ef2782ba7d2a.webp",
+      "videoUrl": "",
+      "description": "Setiap desain dibuat dengan karakteristik modern dan elegan, memprioritaskan kualitas terbaik dan memenuhi kebutuhan pelanggan percetakan eksklusif.",
+      "order": 2,
+      "id": "d3b7fc20-ccba-46c3-919b-74a2fb336e64",
+      "images": [
+        "/api/files/ALIF-portfolio/uploads/65634152-62ba-4256-86a8-ef2782ba7d2a.webp",
+        "/api/files/ALIF-portfolio/uploads/d32a2f28-4064-4d15-ae53-851ef5955dce.webp",
+        "/api/files/ALIF-portfolio/uploads/d599a16e-5e99-4c17-93ee-8ba7a8fcba3e.webp"
+      ]
+    },
+    {
+      "title": "Banner Ads Discord Radol Store",
+      "category": "Motion Grafis",
+      "type": "video",
+      "url": "/api/files/ALIF-portfolio/uploads/6a33e9e0-2337-4363-9835-f96dafabdf85.webp",
+      "videoUrl": "/api/files/ALIF-portfolio/uploads/cb667e5b-6c8b-4bcd-be70-8b73c7d81e0a.mp4",
+      "description": "Campaign Motion Banner dengan reel tipografi yang dinamis. Menciptakan keunggulan sebuah brand game & digital store yang lebih fresh.",
+      "order": 3,
+      "id": "6d8751a6-93b0-4511-b0fb-d7dbfbb86b41",
+      "images": []
+    },
+    {
+      "title": "Konsep Logo Rumah Sakit Nara Nusantara",
+      "category": "Design Grafis",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/0737f87f-907d-49b0-ba65-cd329ab6bbc9.webp",
+      "videoUrl": "",
+      "description": "Proyek ini menyampaikan kesan dapat dipercaya, mencerminkan layanan kesehatan yang sangat baik dan menanamkan rasa aman bagi pasien.",
+      "order": 4,
+      "id": "9cfba671-cd93-4524-bf91-ce5a874afc58",
+      "images": []
+    },
+    {
+      "title": "Konsep Logo Konferensi Kerja Nasional 2026",
+      "category": "Design Grafis",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/55119454-ec8a-4bed-a112-194a47dfe0e0.webp",
+      "videoUrl": "",
+      "description": "Desain identitas visual yang khas dan menyoroti inovasi teknologi tinggi untuk konferensi nasional di Jakarta.",
+      "order": 5,
+      "id": "9b4bb55d-a227-4c57-b9e6-6528c8a0aac5",
+      "images": []
+    },
+    {
+      "title": "Proyek Bekisting Arsitektur dan Interior Workshop",
+      "category": "Editing Komersil",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/0b6a423f-b5ae-49b6-b5aa-e939558d6924.webp",
+      "videoUrl": "",
+      "description": "Merancang katalog komersial bengkel arsitektur sederhana dan modern untuk menciptakan suasana yang bersih dan nyaman.",
+      "order": 6,
+      "id": "918cd01a-d44c-4e41-967b-f95d62aa1ad5",
+      "images": []
+    },
+    {
+      "title": "Set Design Sosmed Jawak Flower",
+      "category": "Editing Komersil",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/a9b71cf5-a2cf-4f68-a9b0-5ae4c52459db.webp",
+      "videoUrl": "",
+      "description": "Setiap desain diedit dengan karakteristik modern dan elegan, memprioritaskan kualitas visual terbaik untuk toko bunga segar.",
+      "order": 7,
+      "id": "a27ce11e-581b-4f16-b18c-35dd71a1ae76",
+      "images": [
+        "/api/files/ALIF-portfolio/uploads/a9b71cf5-a2cf-4f68-a9b0-5ae4c52459db.webp",
+        "/api/files/ALIF-portfolio/uploads/4eaae867-86b6-4108-a892-b80173160b61.webp"
+      ]
+    },
+    {
+      "title": "Set Billboard Restaurant Vegetarian Karunia Baru",
+      "category": "Editing Komersil",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/0ed71c67-9f76-4ac9-88de-7fe266872f58.webp",
+      "videoUrl": "",
+      "description": "Manipulasi dan editing komersial billboard restoran dengan visual makanan yang menggugah selera dan presisi warna tinggi.",
+      "order": 8,
+      "id": "b39df22f-692c-4a27-c29d-46ee82b2bf87",
+      "images": []
+    },
+    {
+      "title": "Showreel 2026 Motion Graphics & Kinetic Typography",
+      "category": "Motion Grafis",
+      "type": "video",
+      "url": "/api/files/ALIF-portfolio/uploads/579546929518-9e396f3cc809.webp",
+      "videoUrl": "/api/files/ALIF-portfolio/uploads/cb667e5b-6c8b-4bcd-be70-8b73c7d81e0a.mp4",
+      "description": "Kompilasi animasi logo kinetik, motion reels promosi, dan video produk sinematik untuk klien agensi global.",
+      "order": 9,
+      "id": "p-motion-9",
+      "images": []
+    },
+    {
+      "title": "UI Wireframe Design Dashboard SaaS Modern",
+      "category": "Design Grafis",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/611162617474-5b21e879e113.webp",
+      "videoUrl": "",
+      "description": "Rancangan wireframe interaktif dan struktur UI dashboard SaaS bernavigasi intuitif untuk pengalaman pengguna optimal.",
+      "order": 10,
+      "id": "p-ui-10",
+      "images": []
+    },
+    {
+      "title": "Packaging Design Kopi Artesanal Gold Foil",
+      "category": "Editing Komersil",
+      "type": "image",
+      "url": "/api/files/ALIF-portfolio/uploads/762365189058-7be5b07e038b.webp",
+      "videoUrl": "",
+      "description": "Desain kemasan kopi dengan efek manipulasi visual gold foil dan render 3D fotorealistik untuk rak supermarket.",
+      "order": 11,
+      "id": "p-pkg-11",
+      "images": []
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Jawak Flower",
+      "role": "Fresh Flower and Bouquet Shop",
+      "avatar": "/api/files/ALIF-portfolio/uploads/4eaae867-86b6-4108-a892-b80173160b61.webp",
+      "rating": 5,
+      "text": "Visual membawa energi yang luar biasa! Perhatiannya pada tren terbaru dengan harmoni warna mengubah kehadiran kami di pasar!",
+      "id": "e32b9240-170f-479f-b51a-0511b3e42dd4"
+    },
+    {
+      "name": "Radol Store",
+      "role": "Limited Roblox Store",
+      "avatar": "/api/files/ALIF-portfolio/uploads/1c9fc223-9146-444c-868a-c8945006411a.webp",
+      "rating": 5,
+      "text": "Kerja sama sangat menguntungkan! Hasil desain menghidupkan proyek kami dengan keahlian terbaik. Profesional dan kolaboratif sepanjang seluruh proses. Respons cepat via WhatsApp juga mempermudah komunikasi.",
+      "id": "d598b3fb-e2b7-4252-b929-f412e41b4a53"
+    },
+    {
+      "name": "Lunar Space",
+      "role": "Gaming Star Booster",
+      "avatar": "/api/files/ALIF-portfolio/uploads/bb53963d-35a5-4dda-884f-6a5e452a3155.webp",
+      "rating": 5,
+      "text": "Kualitas desain kelas atas! Memudahkan kami memperbarui brand kami secara dinamis. Desainer yang sangat direkomendasikan untuk brand premium.",
+      "id": "823fce0b-fb7a-4402-9870-0faf6a2f66a8"
+    }
+  ],
+  "clients": [
+    {
+      "id": "client-1",
+      "name": "Jawak Flower",
+      "category": "Fresh Flower Shop",
+      "logo": "/api/files/ALIF-portfolio/uploads/4eaae867-86b6-4108-a892-b80173160b61.webp",
+      "website": "https://www.instagram.com/jawak_flower/",
+      "description": "Visual membawa energi yang luar biasa! Perhatiannya pada tren terbaru dengan harmoni warna mengubah kehadiran kami di pasar!.",
+      "order": 1
+    },
+    {
+      "id": "client-2",
+      "name": "Radol Store",
+      "category": "Limited Roblox Store",
+      "logo": "/api/files/ALIF-portfolio/uploads/1c9fc223-9146-444c-868a-c8945006411a.webp",
+      "website": "https://www.tiktok.com/@radol62",
+      "description": "Kerja sama sangat menguntungkan! Hasil desain menghidupkan proyek kami dengan keahlian terbaik.",
+      "order": 2
+    },
+    {
+      "id": "client-3",
+      "name": "Lunar Space",
+      "category": "Esports & Booster",
+      "logo": "/api/files/ALIF-portfolio/uploads/bb53963d-35a5-4dda-884f-6a5e452a3155.webp",
+      "website": "",
+      "description": "Kualitas desain kelas atas! Memudahkan kami memperbarui brand kami secara dinamis. Desainer yang sangat direkomendasikan untuk brand premium.",
+      "order": 3
+    },
+    {
+      "id": "client-4",
+      "name": "Malvis Limited",
+      "category": "Top Roblox Shop",
+      "logo": "/api/files/ALIF-portfolio/uploads/fd600144-4200-4eba-bc62-77863e60e863.webp",
+      "website": "",
+      "description": "Hasil desainnya rapi banget dan persis seperti yang aku bayangkan. Komunikasinya juga enak, jadi gampang banget pas minta revisi kecil. Bakal langganan terus sih ini!",
+      "order": 4
+    },
+    {
+      "id": "client-5",
+      "name": "Shades Of Claret",
+      "category": "Event English Theater",
+      "logo": "/api/files/ALIF-portfolio/uploads/ce25dd6e-871d-498f-bd06-11584370a44a.webp",
+      "website": "",
+      "description": "Profesional dan kolaboratif sepanjang seluruh proses. Respons cepat via WhatsApp juga mempermudah komunikasi.",
+      "order": 5
+    }
+  ],
+  "agency": {
+    "name": "UnForeSeen Studio",
+    "short_name": "UFS",
+    "badge": "Creative Design Agency",
+    "tagline": "Not the same, if you compare",
+    "sub_tagline": "A thousand solutions in a single communication.",
+    "story": "UnForeSeen Studio didirikan oleh ALIF H sebagai wadah agensi desain visual strategis yang bergerak melampaui estetika standar. Kami hadir untuk membantu brand, kreator, dan bisnis membangun ekosistem visual menyeluruh—mulai dari identitas brand autentik, wireframe antarmuka pengguna interaktif, hingga produksi konten viral multi-platform di Instagram, TikTok, dan YouTube.",
+    "manifesto": "Kami percaya bahwa desain visual yang hebat bukan sekadar hiasan piksel, melainkan senjata strategis yang mengubah perhatian sekilas menjadi loyalitas dan pertumbuhan bisnis yang nyata.",
+    "founded_year": "2023",
+    "location": "Indonesia (Melayani Klien Global)",
+    "founder_name": "ALIF H",
+    "founder_role": "Founder, Owner & Creative Director",
+    "founder_bio": "ia telah memimpin berbagai kampanye visual untuk 35+ proyek klien di berbagai industri, menggabungkan data psikologi audiens dengan sentuhan visual kontemporer.",
+    "founder_image": "/api/files/ALIF-portfolio/uploads/5f7a22cd-b5ad-411d-84d7-f9af878ed7fb.webp",
+    "logo_image": "/api/files/ALIF-portfolio/uploads/b8734911-7e26-4f65-93a9-2c9b1dc8ed1a.webp",
+    "cover_image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1600&auto=format&fit=crop&q=80",
+    "contact_email": "unforeseenid@gmail.com",
+    "contact_whatsapp": "6283188412473",
+    "stats": [
+      {
+        "value": "80+",
+        "label": "Kampanye Desain Sukses"
+      },
+      {
+        "value": "100%",
+        "label": "Tingkat Kepuasan Klien"
+      },
+      {
+        "value": "1.5M+",
+        "label": "Jangkauan Audiens Sosmed"
+      },
+      {
+        "value": "4.9/5",
+        "label": "Rating Kemitraan Klien"
+      }
+    ],
+    "services": [
+      {
+        "id": "agency-srv-1",
+        "title": "Brand Identity & Design System",
+        "desc": "Konseptualisasi logo master, filosofi visual, palet warna berdaya ingat tinggi, tipografi custom, hingga panduan pedoman merek komprehensif.",
+        "icon": "Palette",
+        "tag": "Core Identity"
+      },
+      {
+        "id": "agency-srv-2",
+        "title": "Sosmed Growth & Viral Content Direction",
+        "desc": "Perancangan template feed Instagram carousels, video reels, short-form visual TikTok, dan thumbnail YouTube click-worthy berkonversi tinggi.",
+        "icon": "Flame",
+        "tag": "Social Media"
+      },
+      {
+        "id": "agency-srv-3",
+        "title": "Wireframing Merchandise Experience",
+        "desc": "Rancangan visual informasi, alur navigasi product, wireframing modern dan prototyping interaktif siap serah-terima pengembang.",
+        "icon": "Layout",
+        "tag": "Digital Product"
+      },
+      {
+        "id": "agency-srv-4",
+        "title": "Motion Graphics & Video Editing",
+        "desc": "Animasi tipografi kinetik, bumper logo dinamis, motion ads untuk promosi kampanye, serta video reel sinematik yang memikat mata.",
+        "icon": "Video",
+        "tag": "Motion & 3D"
+      }
+    ],
+    "handles": {
+      "instagram": "https://instagram.com/unforeseen.studioo",
+      "instagram_handle": "@unforeseen.studioo",
+      "tiktok": "https://tiktok.com/@unforeseen.studio",
+      "tiktok_handle": "@unforeseen.studio",
+      "youtube": "https://youtube.com/@unforeseenstudio",
+      "youtube_handle": "@unforeseenstudio"
+    },
+    "last_synced": "2026-09-22T17:00:00Z"
+  },
+  "socialPosts": [
+    {
+      "id": "post-ig-1",
+      "platform": "instagram",
+      "author": "@unforeseen.studioo",
+      "title": "Studi Kasus Rebranding: Visual Hierarchy Modern untuk Brand Gen-Z",
+      "caption": "Eksplorasi brand identity terbaru dari studio kami. Memadukan kontras tipografi berani dengan nuansa emerald hijau tua dan aksen emas untuk menciptakan identitas berdaya ingat tinggi.",
+      "url": "https://instagram.com/unforeseen.studioo",
+      "mediaUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
+      "publishedAt": "2026-09-21T10:30:00Z",
+      "likes": "1.4k",
+      "comments": "89",
+      "tag": "Instagram Reel / Carousel",
+      "isAutoSynced": true
+    },
+    {
+      "id": "post-tt-1",
+      "platform": "tiktok",
+      "author": "@unforeseen.studio",
+      "title": "Behind The Scenes: Bikin Logo Kinetik & Animasi dalam 3 Jam",
+      "caption": "Spill alur kerja Unforeseen Studio merancang logo kinetik mulai dari moodboard vektor, penataan bezier curves hingga export frame animasi halus!",
+      "url": "https://tiktok.com/@unforeseen.studio",
+      "mediaUrl": "https://images.unsplash.com/photo-1764429612824-76b4a677556a?w=800&auto=format&fit=crop&q=80",
+      "videoPreview": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "publishedAt": "2026-09-20T14:15:00Z",
+      "likes": "28.5k",
+      "comments": "412",
+      "views": "142k",
+      "tag": "TikTok Video",
+      "isAutoSynced": true
+    },
+    {
+      "id": "post-yt-1",
+      "platform": "youtube",
+      "author": "Unforeseen Studio by ALIF H",
+      "title": "Design Breakdown: Rahasia Desain Feed Sosmed yang Bikin Audiens Stop Scrolling",
+      "caption": "Video tutorial & breakdown studio bagaimana kami mengonsep visual campaign untuk brand klien dengan retensi tinggi dan psikologi warna.",
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "mediaUrl": "https://images.unsplash.com/photo-1715154470884-1c2be0b0129f?w=800&auto=format&fit=crop&q=80",
+      "publishedAt": "2026-09-18T08:00:00Z",
+      "views": "18.2k",
+      "duration": "12:45",
+      "likes": "1.1k",
+      "tag": "YouTube Studio Tutorial",
+      "isAutoSynced": true
+    },
+    {
+      "id": "post-ig-2",
+      "platform": "instagram",
+      "author": "@unforeseen.studioo",
+      "title": "Packaging & Merch Series — Unforeseen Studio Drop Vol. 1",
+      "caption": "Rangkaian mock up kemasan kopi artesanal dan merchandise eksklusif karya ALIF H bersama Unforeseen Studio dengan finishing foil emas.",
+      "url": "https://instagram.com/unforeseen.studioo",
+      "mediaUrl": "https://images.unsplash.com/photo-1762365189058-7be5b07e038b?w=800&auto=format&fit=crop&q=80",
+      "publishedAt": "2026-09-16T16:20:00Z",
+      "likes": "2.1k",
+      "comments": "120",
+      "tag": "Instagram Feed Post",
+      "isAutoSynced": true
+    },
+    {
+      "id": "post-tt-2",
+      "platform": "tiktok",
+      "author": "@unforeseen.studio",
+      "title": "3 Kesalahan Pemula Saat Bikin Wireframe Website yang Sering Dilakukan",
+      "caption": "Tips wireframing praktis agar alur checkout user gak bingung dan proses coding lancar tanpa revisi berulang! Save buat nanti.",
+      "url": "https://tiktok.com/@unforeseen.studio",
+      "mediaUrl": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&auto=format&fit=crop&q=80",
+      "videoPreview": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "publishedAt": "2026-09-15T11:40:00Z",
+      "likes": "45.8k",
+      "comments": "680",
+      "views": "280k",
+      "tag": "TikTok Tips",
+      "isAutoSynced": true
+    },
+    {
+      "id": "post-yt-2",
+      "platform": "youtube",
+      "author": "Unforeseen Studio by ALIF H",
+      "title": "Showreel 2026: Unforeseen Studio — Visual Direction, Branding & Motion",
+      "caption": "Kompilasi proyek desain identitas, video reel promosi, dan karya visual studio terbaik sepanjang tahun ini untuk klien lokal dan global.",
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "mediaUrl": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=800&auto=format&fit=crop&q=80",
+      "publishedAt": "2026-09-12T13:00:00Z",
+      "views": "34.5k",
+      "duration": "02:30",
+      "likes": "2.8k",
+      "tag": "YouTube Showreel",
+      "isAutoSynced": true
+    }
+  ],
+  "navbar": {
+    "brand_name": "UnForeSeen Studio",
+    "brand_dot": ".",
+    "brand_sub": "Creative Agency by ALIF H",
+    "logo_image": "/api/files/ALIF-portfolio/uploads/b8734911-7e26-4f65-93a9-2c9b1dc8ed1a.webp",
+    "logo_type": "image",
+    "menu_beranda": "Beranda",
+    "menu_motion_ads": "Paket & Layanan",
+    "menu_testimoni": "Testimoni Klien",
+    "menu_studio": "Studio",
+    "menu_kemitraan": "Kemitraan",
+    "menu_bantuan": "Bantuan",
+    "dropdown_profil": "Profil Agensi",
+    "dropdown_metodologi": "Metodologi Kerja Studio",
+    "dropdown_tools": "Perangkat Lunak Andalan",
+    "dropdown_testimoni": "Testimoni Klien",
+    "dropdown_proyek": "Mulai Proyek Desain",
+    "dropdown_retainer": "Konsultasi Retainer",
+    "menu_komunitas": "Komunitas",
+    "menu_team": "Tim Agency"
+  },
+  "motionAds": {
+    "badge": "Studio Motion & Performance Advertising",
+    "title_lead": "Materi Iklan Digital Berdaya Pikat",
+    "title_highlight": "Tinggi & Menghentikan Scroll",
+    "desc": "Jangan biarkan anggaran iklan Anda terbuang sia-sia karena visual yang membosankan. Kami merancang video reels kinetik, iklan TikTok interaktif, dan materi visual yang memicu konversi serta lonjakan penjualan.",
+    "cta_text": "Pesan Kampanye Iklan Studio",
+    "services": [
+      {
+        "title": "Viral TikTok & Reels Motion Ads",
+        "desc": "Format video kinetik vertikal 9:16 dengan hook visual 3 detik pertama, sound design dinamis, dan tipografi ekspresif yang menahan retensi audiens di feed.",
+        "stat": "300% Avg. Watch Time Increase",
+        "platform": "TikTok & Instagram Reels"
+      },
+      {
+        "title": "High-CTR YouTube Thumbnails & Banners",
+        "desc": "Perancangan thumbnail berbasis psikologi rasa penasaran (curiosity gap) dengan kontras visual tajam yang mendongkrak rasio klik-tayang (CTR) hingga dua digit.",
+        "stat": "12-18% Target CTR Range",
+        "platform": "YouTube Long-form & Shorts"
+      },
+      {
+        "title": "Paid Social Ads Creative (Meta & TikTok Ads)",
+        "desc": "Paket materi iklan gambar statis & carousel yang dioptimalkan untuk direct response, conversion rate, dan ROI tinggi pada kampanye iklan berbayar.",
+        "stat": "ROAS Focused Creative",
+        "platform": "Meta Ads & TikTok For Business"
+      },
+      {
+        "title": "Kinetic Typography & Logo Bumper Animation",
+        "desc": "Animasi logo intro/outro sinematik dan motion graphic teks ritmis untuk memperkuat ingatan merek pada setiap video promosi kampanye Anda.",
+        "stat": "Studio-Grade Motion Precision",
+        "platform": "Multi-Platform Video Standard"
+      }
+    ]
+  },
+  "methodology": {
+    "badge": "Alur Kerja 4 Fase Teruji",
+    "title": "Metodologi Kerja Studio",
+    "desc": "Dari analisis psikologi audiens hingga penyerahan master asset, setiap tahapan dirancang terstruktur demi hasil visual presisi tinggi.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Riset & Psikologi Brand",
+        "subtitle": "Discovery, Positioning & Audience Analysis",
+        "desc": "Menganalisis secara mendalam identitas bisnis, target audiens, lanskap kompetitor, serta positioning pasar sebelum masuk ke proses visual.",
+        "deliverables": [
+          "Brand Personality Matrix",
+          "Competitor Visual Benchmarking",
+          "Creative Brief & Project Scope"
+        ],
+        "duration": "Hari 1 — 3"
+      },
+      {
+        "step": "02",
+        "title": "Arah Seni & Konsep",
+        "subtitle": "Art Direction, Moodboard & Styleform",
+        "desc": "Menyusun arah seni (art direction) melalui moodboard tematik, formula tipografi, psikologi palet warna, serta sketsa konseptual orisinal.",
+        "deliverables": [
+          "Curated Moodboard",
+          "Typography & Color Exploration",
+          "2 — 3 Visual Concept Routes"
+        ],
+        "duration": "Hari 3 — 7"
+      },
+      {
+        "step": "03",
+        "title": "Prototipe & Sistematisasi",
+        "subtitle": "Design Execution & Prototyping",
+        "desc": "Mengeksekusi desain dalam resolusi tinggi: pembuatan master vektor, wireframing interaktif Figma, storyboard reel, dan animasi kinetik halus.",
+        "deliverables": [
+          "High-Fidelity Vector Art",
+          "Interactive Figma Prototype",
+          "Design System & Asset Library"
+        ],
+        "duration": "Hari 7 — 14"
+      },
+      {
+        "step": "04",
+        "title": "Peluncuran & Hasil Nyata",
+        "subtitle": "Quality Assurance & Production Hand-off",
+        "desc": "Tahap finalisasi, pengujian skalabilitas multi-perangkat, ekspor berkas master berstandar industri, serta penyerahan hak cipta penuh kepada klien.",
+        "deliverables": [
+          "All Master Files (.AI, .SVG, .FIG, .PSD, .MP4)",
+          "Brand Guidelines PDF",
+          "Commercial Usage License"
+        ],
+        "duration": "Hari 14 — Selesai"
+      }
+    ]
+  },
+  "helpPage": {
+    "badge": "Layanan Dukungan & Informasi",
+    "title": "Pusat Bantuan & Kebijakan Studio",
+    "desc": "Temukan jawaban lengkap seputar alur kerja, hak cipta, batas revisi, dan termin pembayaran bersama UnForeSeen Studio.",
+    "faqs": [
+      {
+        "category": "Pengerjaan",
+        "q": "Bagaimana alur kerja awal saat memesan desain di UnForeSeen Studio?",
+        "a": "Setelah Anda menghubungi kami via WhatsApp, kami akan mengirimkan brief kreatif singkat untuk memahami visi brand, target pasar, serta referensi visual Anda. Setelah brief disetujui dan DP terkonfirmasi, kami langsung memulai fase riset dan eksplorasi konsep."
+      },
+      {
+        "category": "Pengerjaan",
+        "q": "Berapa lama durasi pengerjaan rata-rata untuk setiap proyek?",
+        "a": "Durasi proyek bervariasi bergantung pada skala: Proyek Brand Identity & Logo Master memakan waktu 7 — 14 hari kerja; Desain Wireframe berkisar antara 10 — 21 hari; sedangkan materi Motion & Ads dapat selesai dalam 3 — 5 hari kerja."
+      },
+      {
+        "category": "Revisi",
+        "q": "Berapa kali batas revisi yang diberikan untuk setiap proyek?",
+        "a": "Setiap proyek standar mencakup 2 hingga 3 putaran revisi terarah (major feedback rounds) untuk memastikan hasil akhir selaras sempurna dengan tujuan bisnis Anda. Untuk klien Program Retainer Bulanan, revisi diberikan tanpa batasan kuota selama periode kontrak berjalan."
+      },
+      {
+        "category": "Hak Cipta",
+        "q": "Format berkas apa saja yang akan diserahkan setelah proyek selesai?",
+        "a": "Anda akan menerima berkas master resolusi tinggi berstandar industri: berkas vektor (.AI, .SVG, .EPS), berkas UI (.FIG), berkas motion (.MP4 ProRes 4K), serta panduan pedoman merek digital (.PDF)."
+      },
+      {
+        "category": "Hak Cipta",
+        "q": "Apakah seluruh hak cipta dan kepemilikan komersial menjadi milik klien?",
+        "a": "Ya, 100%. Setelah pelunasan pembayaran akhir diselesaikan, seluruh hak cipta komersial atas karya desain yang disetujui menjadi hak milik penuh klien tanpa royalti tambahan."
+      },
+      {
+        "category": "Pembayaran",
+        "q": "Bagaimana skema termin pembayaran yang berlaku?",
+        "a": "Kami menerapkan sistem termin transparan: Down Payment (DP) 50% di awal sebelum proyek dimulai, dan pelunasan 50% sisanya setelah desain final disetujui sebelum penyerahan berkas master resolusi tinggi."
+      }
+    ]
+  },
+  "bannerSettings": {
+    "enabled": true,
+    "autoPlay": true,
+    "interval": 4500,
+    "showArrows": true,
+    "showDots": true,
+    "aspectRatio": "banner",
+    "showProgressBar": true,
+    "showCounter": true,
+    "bannerHeight": "standard",
+    "pauseOnHover": true,
+    "borderRadius": "standard"
+  },
+  "banners": [
+    {
+      "id": "banner-promo-1",
+      "isActive": true,
+      "type": "custom",
+      "tag": "FREE",
+      "badge": "Khusus untuk kamu",
+      "badgeIcon": "Sparkles",
+      "title": "Creative Agency & Ads",
+      "highlight": "PASTI MEMIKAT!",
+      "highlightStyle": "cyan-blue",
+      "priceLabel": "Mulai dari",
+      "priceValue": "Update Rate",
+      "subtitle": "Kembangkan brand dan konversi bisnismu dengan visual berdaya pikat tinggi.",
+      "ctaText": "Beli sekarang",
+      "ctaLink": "https://wa.me/6283188412473?text=Halo%20UnForeSeen%20Studio,%20saya%20tertarik%20dengan%20promo%20banner%20creative%20agency!",
+      "ctaStyle": "gradient-blue",
+      "secondaryCtaText": "Lihat Layanan",
+      "secondaryCtaLink": "/layanan",
+      "bgType": "gradient",
+      "gradientTheme": "magenta-blue",
+      "showPattern": true,
+      "patternType": "dots",
+      "patternOpacity": 15,
+      "layout": "split",
+      "imageUrl": "",
+      "order": 1
+    },
+    {
+      "id": "banner-promo-2",
+      "isActive": true,
+      "type": "custom",
+      "tag": "PAKET EKSKLUSIF",
+      "badge": "Design, Foto & Drone 4K",
+      "badgeIcon": "Flame",
+      "title": "Creative Design, Foto & Drone",
+      "highlight": "PAKET LENGKAP",
+      "highlightStyle": "gold-amber",
+      "priceLabel": "Investasi Mulai",
+      "priceValue": "Update Rate",
+      "subtitle": "Jasa desain identitas brand, fotografi produk komersial & videografi sinematik drone 4K.",
+      "ctaText": "Lihat Layanan & Harga",
+      "ctaLink": "/layanan",
+      "ctaStyle": "gold",
+      "secondaryCtaText": "Hitung Biaya",
+      "secondaryCtaLink": "/kalkulator",
+      "bgType": "gradient",
+      "gradientTheme": "emerald-gold",
+      "showPattern": true,
+      "patternType": "grid",
+      "patternOpacity": 20,
+      "layout": "split",
+      "imageUrl": "",
+      "order": 2
+    },
+    {
+      "id": "banner-promo-3",
+      "isActive": true,
+      "type": "custom",
+      "tag": "OFFER",
+      "badge": "Garansi Orisinal 100%",
+      "badgeIcon": "Tag",
+      "title": "Paket Master Brand Identity",
+      "highlight": "KOMPLET VEKTOR",
+      "highlightStyle": "ruby-red",
+      "priceLabel": "Investasi Mulai",
+      "priceValue": "Update Rate",
+      "subtitle": "Riset filosofis, master vektor .AI & .SVG, sistem warna, dan brand guideline komprehensif.",
+      "ctaText": "Lihat Semua Paket",
+      "ctaLink": "/layanan",
+      "ctaStyle": "ruby",
+      "secondaryCtaText": "Kalkulator Brief",
+      "secondaryCtaLink": "/kalkulator",
+      "bgType": "gradient",
+      "gradientTheme": "purple-cyan",
+      "showPattern": true,
+      "patternType": "dots",
+      "patternOpacity": 15,
+      "layout": "split",
+      "imageUrl": "",
+      "order": 3
+    }
+  ],
+  "servicesPricingPage": {
+    "badge": "Katalog Layanan & Investasi Resmi",
+    "title_lead": "Paket Layanan & Investasi",
+    "title_highlight": "Creative & Image Manipulation Design",
+    "desc": "Tingkatkan nilai dan kredibilitas visual merek Anda lewat solusi desain grafis presisi: perancangan master brand identity, manipulasi visual citra produk fotorealistik, packaging, company profile, hingga aset konten digital berstandar global.",
+    "hero_image": "",
+    "cta_whatsapp_text": "Konsultasi Kebutuhan Desain Gratis",
+    "proposal_url": "",
+    "categories": [
+      {
+        "id": "image-manipulation",
+        "name": "Image Manipulation Design",
+        "icon": "Wand2",
+        "desc": "Manipulasi visual digital, retouching fotorealistik, dan rancangan aset promosi komersial untuk memperkuat persepsi merek Anda.",
+        "packages": [
+          {
+            "id": "pkg-company-profile",
+            "name": "Company Profile Design",
+            "tagline": "Layout Editorial Profesional dengan Retouching & Manipulasi Visual Korporat",
+            "description": "Perancangan company profile prestisius untuk memikat investor dan mitra bisnis. Meliputi retouching foto tim & fasilitas kantor, manipulasi visual representasi korporat, infografis data pencapaian, serta layout siap cetak (print-ready PDF) dan versi digital responsif.",
+            "price": "Rp 1.450.000",
+            "priceNumeric": 1450000,
+            "period": "/ booklet (s.d 12 hal)",
+            "isPopular": false,
+            "duration": "4 — 6 Hari Kerja",
+            "badge": "Corporate",
+            "features": [
+              "Desain Sampul & Halaman Isi s.d 12 Halaman Eksklusif",
+              "Photo Retouching & Composite Manipulation Foto Perusahaan",
+              "Infografis Struktur, Visi Misi & Milestones Perusahaan",
+              "Format Siap Cetak (CMYK 300DPI) + Digital PDF Interaktif",
+              "File Mentah Master (.AI / .PSD) & Lisensi Tipografi",
+              "Revisi Terarah 3x dengan Garansi Kepuasan"
+            ]
+          },
+          {
+            "id": "pkg-brand-guidelines",
+            "name": "Brand Guidelines System",
+            "tagline": "Panduan Standar Identitas Visual Komprehensif & Komposisi Brand",
+            "description": "Buku pedoman acuan visual lengkap untuk menjaga konsistensi identitas merek Anda di segala media. Memuat aturan ruang logo, manipulasi citra fotografi brand (do & dont), palet warna Pantone/CMYK/RGB/Hex, hierarki tipografi, serta visual mockup penerapan di berbagai media promosi.",
+            "price": "Rp 1.850.000",
+            "priceNumeric": 1850000,
+            "period": "/ manual lengkap",
+            "isPopular": true,
+            "duration": "5 — 7 Hari Kerja",
+            "badge": "Master Guide",
+            "features": [
+              "Master Brand Book PDF 20+ Halaman Panduan Resmi",
+              "Aturan Konstruksi Logo, Clear Space & Dos and Donts",
+              "Color Harmony System (Pantone, CMYK, RGB & Hex Code)",
+              "Panduan Moodboard Gaya Foto & Image Manipulation Treatment",
+              "Hierarki Tipografi Utama & Sekunder",
+              "Contoh Aplikasi Mockup Realistis di Berbagai Media"
+            ]
+          },
+          {
+            "id": "pkg-merchandise",
+            "name": "Merchandise & Apparel Mockup",
+            "tagline": "Manipulasi Visual Fotorealistik Produk Merchandise & Apparel Siap Cetak",
+            "description": "Perancangan visual merchandise brand yang memikat audiens dengan manipulasi 3D mockup fotorealistik. Cocok untuk t-shirt, hoodie, totebag, lanyard, tumbler, mug, dan notebook dengan pemisahan warna sablon/DTF dan file siap lempar ke vendor percetakan.",
+            "price": "Rp 650.000",
+            "priceNumeric": 650000,
+            "period": "/ paket (3 item)",
+            "isPopular": false,
+            "duration": "2 — 3 Hari Kerja",
+            "badge": "Production-Ready",
+            "features": [
+              "Pilihan 3 Jenis Merchandise (Kaos/Totebag/Tumbler/dll)",
+              "Manipulasi 3D Mockup Fotorealistik Sudut Depan, Belakang & Detail",
+              "File Produksi Vector Separasi Warna (AI/EPS/PDF)",
+              "Petunjuk Ukuran Cetak, Posisi Sablon & Kode Warna CMYK",
+              "Format Preview High-Res untuk Promosi Katalog/Pre-Order",
+              "Revisi Desain Fleksibel 2x"
+            ]
+          },
+          {
+            "id": "pkg-packaging",
+            "name": "Packaging & Label Produk",
+            "tagline": "Desain Kemasan Memikat Konsumen dengan Die-Cut Presisi & 3D Realistic Render",
+            "description": "Kemasan adalah penentu keputusan beli dalam hitungan detik. Kami merancang desain kemasan (box, standing pouch, botol, can, wrapper) dengan manipulasi visual 3D photorealistic render yang memukau rak toko serta garis die-cut berpresisi tinggi untuk kemudahan cetak di percetakan manapun.",
+            "price": "Rp 1.250.000",
+            "priceNumeric": 1250000,
+            "period": "/ varian produk",
+            "isPopular": true,
+            "duration": "3 — 5 Hari Kerja",
+            "badge": "Best Seller",
+            "features": [
+              "Garis Pola / Dieline Potong Presisi Sesuai Dimensi Kemasan",
+              "Manipulasi Visual 3D Render Realistis untuk Foto Display",
+              "Penyusunan Komposisi Label (Nutrisi, Barcode, Legalitas)",
+              "Finishing Efek Khusus (Foil Emas, Spot UV, Emboss Ready)",
+              "File Master Siap Cetak 300DPI CMYK (.AI / .PDF / .PSD)",
+              "Pendampingan Teknis Spesifikasi Bahan ke Pihak Percetakan"
+            ]
+          },
+          {
+            "id": "pkg-stationary",
+            "name": "Stationary & Corporate Collateral",
+            "tagline": "Identitas Surat Menyurat & Alat Kantor Eksekutif Berkesan Profesional",
+            "description": "Bangun reputasi terpercaya sejak kontak pertama. Paket stationary mencakup manipulasi mockup visual dan layout siap cetak untuk kartu nama eksklusif, kop surat resmi, amplop berlogo, map berkas perusahaan (folder), nota/invoice, dan ID card karyawan.",
+            "price": "Rp 550.000",
+            "priceNumeric": 550000,
+            "period": "/ paket lengkap",
+            "duration": "2 — 3 Hari Kerja",
+            "badge": "Office Identity",
+            "isPopular": false,
+            "features": [
+              "Kartu Nama Eksekutif (2 Sisi, Siap Cetak Spot UV/Emboss)",
+              "Kop Surat Resmi (Template Word .docx + Vector .AI/PDF)",
+              "Amplop Surat Resmi (Ukuran Standar & Kabinet)",
+              "Map Dokumen Perusahaan (Company Folder dengan Kantung Kartu)",
+              "ID Card Karyawan & Tali Lanyard Desain Selaras",
+              "Manipulasi Visual Mockup Stationary Lengkap untuk Presentasi"
+            ]
+          },
+          {
+            "id": "pkg-thumbnail",
+            "name": "Thumbnail Content High-CTR",
+            "tagline": "Manipulasi Visual Pop-Out, Retouching Wajah & Tipografi Pemicu Klik Maksimal",
+            "description": "Tingkatkan rasio klik (Click-Through Rate) video YouTube, Reels, dan TikTok Anda hingga 3x lipat. Melibatkan manipulasi composite ekspresi, lighting efek neon/rim light, manipulasi background dramatis, serta tipografi kontras tinggi yang langsung memancing rasa ingin tahu penonton.",
+            "price": "Rp 350.000",
+            "priceNumeric": 350000,
+            "period": "/ paket (3 thumbnail)",
+            "duration": "1 — 2 Hari Kerja",
+            "badge": "High-CTR Booster",
+            "isPopular": false,
+            "features": [
+              "3 Thumbnail Kustom untuk YouTube, TikTok atau Instagram Reels",
+              "Photo Retouching Wajah, Glow Efek & Subject Cutout Tajam",
+              "Manipulasi Background Composite Dramatis & Efek Objek 3D",
+              "Tipografi Bold Kontras Tinggi yang Terbaca Jelas di Layar HP",
+              "Optimasi Rasio Aspek (16:9 Landscape & 9:16 Vertikal)",
+              "Format High-Res JPG/PNG Siap Unggah (Standar YouTube/Meta)"
+            ]
+          },
+          {
+            "id": "pkg-feed-sosmed",
+            "name": "Feed Sosmed & Carousel",
+            "tagline": "Visual Feed Terkonsep, Color Grading Harmonis & Manipulasi Gambar Stop-Scroll",
+            "description": "Jadikan tampilan akun Instagram brand Anda tampak berkelas dan rapi. Paket mencakup manipulasi visual gambar produk, penggabungan elemen fotorealistik, color grading harmonis, serta tata letak carousel interaktif yang mendorong interaksi simpan dan bagikan (Save & Share).",
+            "price": "Rp 850.000",
+            "priceNumeric": 850000,
+            "period": "/ paket (6 post / 1 carousel 7 slide)",
+            "duration": "2 — 4 Hari Kerja",
+            "badge": "Social Favorite",
+            "isPopular": true,
+            "features": [
+              "Pilihan 6 Desain Single Post ATAU 1 Carousel Seamless 7 Slide",
+              "Manipulasi Visual Gambar Produk dengan Efek Floating & Shadow Realistis",
+              "Color Harmony Terkalibrasi Sesuai Warna Identitas Brand",
+              "Copywriting Hook Singkat & Penataan Tipografi Eye-Catching",
+              "File Mentah Template yang Dapat Diedit Ulang (.PSD / Figma)",
+              "Format Ekspor Optimal 1080x1350px (Instagram Portrait Standar)"
+            ]
+          },
+          {
+            "id": "pkg-katalog-marketplace",
+            "name": "Katalog Marketplace & E-Commerce",
+            "tagline": "Manipulasi Hero Banner Toko & Gambar Produk Konversi Tinggi di Marketplace",
+            "description": "Tingkatkan penjualan toko online Anda dengan visual produk yang tampak mewah dan informatif. Kami menggabungkan manipulasi foto produk studio look, bayangan dan pantulan natural, infografis keunggulan fitur, serta banner header dekorasi toko Shopee / Tokopedia / TikTok Shop yang profesional.",
+            "price": "Rp 950.000",
+            "priceNumeric": 950000,
+            "period": "/ produk (5 banner info)",
+            "duration": "2 — 4 Hari Kerja",
+            "badge": "Conversion Booster",
+            "isPopular": false,
+            "features": [
+              "1 Hero Image Utama (Background White/Thematic Clean)",
+              "4 Banner Infografis Fitur, Komposisi Bahan & Panduan Ukuran",
+              "Manipulasi Retouching Detail Produk, Warna Akurat & Hapus Noda",
+              "Efek 3D Floating, Water Splash, Lighting atau Shadow Realistis",
+              "Kompatibel Format Shopee, Tokopedia, Lazada & TikTok Shop",
+              "Bonus 1 Banner Header Dekorasi Toko Resmi (Desktop & Mobile)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "creative-design",
+        "name": "Creative Brand Design",
+        "icon": "Palette",
+        "desc": "Perancangan identitas visual fundamental dari logo master hingga aset merek komprehensif.",
+        "packages": [
+          {
+            "id": "pkg-starter-brand",
+            "name": "Starter Brand Kit",
+            "tagline": "Esensial Identitas Logo Master untuk UMKM & Bisnis Rintisan",
+            "description": "Paket perancangan logo esensial bagi bisnis yang baru merintis namun ingin tampil profesional dan kredibel sejak hari pertama. Mencakup 3 opsi konsep unik, kartu nama, dan semua format file master resolusi tinggi.",
+            "price": "Rp 750.000",
+            "priceNumeric": 750000,
+            "period": "/ paket",
+            "isPopular": false,
+            "duration": "3 — 5 Hari Kerja",
+            "features": [
+              "3 Pilihan Konsep Logo Master Orisinal",
+              "Filosofi Makna Desain & Moodboard Warna",
+              "Master File Lengkap (.AI, .EPS, .SVG, .PDF, .PNG High-Res)",
+              "Desain Kartu Nama Eksekutif Siap Cetak",
+              "Revisi Terarah 2 Putaran"
+            ]
+          },
+          {
+            "id": "pkg-pro-identity",
+            "name": "Pro Business Identity",
+            "tagline": "Identitas Merek Terintegrasi untuk Perusahaan & Brand Berkembang",
+            "description": "Solusi identitas menyeluruh bagi bisnis yang siap melakukan penetrasi pasar agresif. Memberikan fondasi identitas kokoh dari logo, brand book, stationary, hingga visual mockup promosi.",
+            "price": "Rp 1.500.000",
+            "priceNumeric": 1500000,
+            "period": "/ paket",
+            "isPopular": true,
+            "badge": "Paling Populer",
+            "duration": "5 — 7 Hari Kerja",
+            "features": [
+              "4 Opsi Konsep Logo Master + Submark & Favicon",
+              "Brand Guidelines Mini (Color Palette, Typography, Rules)",
+              "Set Desain Stationary (Kartu Nama, Kop Surat, Amplop)",
+              "3D Visual Mockup Aplikasi Brand di Berbagai Media",
+              "Lisensi Komersial Penuh & Hak Cipta 100% Milik Anda"
+            ]
+          },
+          {
+            "id": "pkg-ecosystem-ui",
+            "name": "Full Ecosystem Brand",
+            "tagline": "Ekosistem Visual Terlengkap: Brand Identity, Design System & Landing Page",
+            "description": "Transformasi visual skala penuh mencakup master logo, brand guidelines lengkap, sistem desain, dan landing page modern siap konversi tinggi.",
+            "price": "Rp 3.200.000",
+            "priceNumeric": 3200000,
+            "period": "/ paket lengkap",
+            "isPopular": false,
+            "duration": "10 — 14 Hari Kerja",
+            "features": [
+              "Identitas Brand Menyeluruh + Sistem Desain Lengkap",
+              "Master Brand Guidelines Book (Format PDF 25+ Halaman)",
+              "Aset Grafis Promosi Media Sosial & Iklan Digital",
+              "Konsultasi Strategis 1-on-1 dengan Creative Director"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bundle-solution",
+        "name": "Paket Bundle Bisnis",
+        "icon": "Sparkles",
+        "desc": "Solusi gabungan paling hemat: Mengintegrasikan desain identitas merek dan manipulasi gambar sekaligus.",
+        "packages": [
+          {
+            "id": "bundle-umkm",
+            "name": "UMKM Accelerator Launch Pack",
+            "tagline": "Semua Kebutuhan Peluncuran Brand Baru dalam 1 Paket Terpadu",
+            "description": "Paket gabungan paling efisien bagi brand baru: Desain Logo Master, Kemasan/Label Produk, 6 Desain Feed Sosmed, dan Kartu Nama dengan penghematan hingga 30% dibanding memesan terpisah.",
+            "price": "Rp 2.450.000",
+            "priceNumeric": 2450000,
+            "period": "/ paket lengkap",
+            "isPopular": false,
+            "duration": "5 — 7 Hari Kerja",
+            "features": [
+              "Desain Logo Master + Mini Brand Guidelines",
+              "Desain Kemasan / Label Produk dengan 3D Mockup",
+              "6 Desain Feed Media Sosial Promosi Peluncuran",
+              "Desain Kartu Nama & Stationary Bisnis",
+              "Hemat Rp 750.000 Dibandingkan Pesan Satuan",
+              "Dedicated Project Manager & Konsultasi Langsung"
+            ]
+          },
+          {
+            "id": "bundle-ecommerce-booster",
+            "name": "E-Commerce & Digital Brand Booster",
+            "tagline": "Kombinasi Strategis Desain Kemasan, Katalog Marketplace & Konten Promosi Konversi Tinggi",
+            "description": "Paket bundle ideal untuk bisnis yang ingin mendominasi penjualan online dan memperkuat citra di marketplace. Menggabungkan perancangan Brand Guidelines Mini, Desain Kemasan Produk 3D Photorealistic, Paket Katalog Marketplace Lengkap (Shopee/Tokopedia), 6 Feed Media Sosial, dan 3 High-CTR Thumbnail Konten dalam satu alur pengerjaan terintegrasi yang hemat biaya.",
+            "price": "Rp 3.650.000",
+            "priceNumeric": 3650000,
+            "period": "/ paket bisnis",
+            "isPopular": false,
+            "badge": "Pilihan E-Commerce",
+            "duration": "7 — 9 Hari Kerja",
+            "features": [
+              "Mini Brand Guidelines & Color Palette System",
+              "Desain Kemasan / Label Produk dengan 3D Mockup Render",
+              "Paket Katalog Marketplace E-Commerce (5 Banner Lengkap)",
+              "6 Desain Feed Media Sosial Promosi / Carousel Edukasi",
+              "3 Thumbnail Konten High-CTR untuk YouTube & Reels",
+              "Hemat Rp 1.150.000 Dibandingkan Pesan Satuan",
+              "Semua Master File Resolusi Tinggi (.AI, .PSD, .PNG)"
+            ]
+          },
+          {
+            "id": "bundle-ultimate",
+            "name": "Ultimate Brand & Manipulation Ecosystem",
+            "tagline": "Solusi Visual Paripurna untuk Dominasi Pasar & Skala Korporat",
+            "description": "Ekosistem visual terlengkap tanpa kompromi: Brand Guidelines Lengkap, Company Profile, Desain Packaging, Merchandise Mockup, Katalog Marketplace, Feed Sosmed, dan seluruh master file asli resolusi penuh.",
+            "price": "Rp 4.950.000",
+            "priceNumeric": 4950000,
+            "period": "/ kampanye total",
+            "isPopular": true,
+            "badge": "Best Value",
+            "duration": "10 — 14 Hari Kerja",
+            "features": [
+              "Master Brand Guidelines Book 20+ Halaman",
+              "Desain Company Profile Eksklusif s.d 12 Halaman",
+              "Desain Packaging & Label dengan 3D Photorealistic Render",
+              "Paket Desain Merchandise & Apparel (3 Item Mockup)",
+              "Paket Banner Katalog Marketplace E-Commerce",
+              "Paket Feed Media Sosial & Carousel Promosi",
+              "Semua Master File Asli (.AI, .PSD, .PDF 300DPI) Hak Cipta 100%"
+            ]
+          }
+        ]
+      }
+    ],
+    "workflow": [
+      {
+        "step": "01",
+        "title": "Konsultasi & Brief Kebutuhan",
+        "desc": "Diskusi target audiens, referensi visual, pemilihan paket Image Manipulation atau Brand Design via WhatsApp."
+      },
+      {
+        "step": "02",
+        "title": "Eksplorasi Konsep & Moodboard",
+        "desc": "Penyusunan referensi visual manipulasi gambar, tone warna, komposisi layout, dan persetujuan arah estetika."
+      },
+      {
+        "step": "03",
+        "title": "Eksekusi Desain & Composite Manipulation",
+        "desc": "Proses perancangan grafis, penataan tipografi presisi, digital imaging, photo composite, dan render mockup 3D fotorealistik."
+      },
+      {
+        "step": "04",
+        "title": "Review, Revisi & Serah Terima Master File",
+        "desc": "Klien memeriksa hasil, revisi terarah hingga puas, lalu serah terima seluruh file master beresolusi tinggi siap cetak & digital."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah saya bisa memesan paket Image Manipulation secara kustom (misal hanya packaging dan feed sosmed)?",
+        "a": "Tentu saja! Anda dapat memesan paket satuan sesuai kebutuhan, atau berkonsultasi langsung via WhatsApp untuk penawaran harga custom yang disesuaikan dengan anggaran dan skala bisnis Anda."
+      },
+      {
+        "q": "Format file apa saja yang akan saya terima setelah proyek selesai?",
+        "a": "Anda akan mendapatkan paket file master lengkap: format vector (.AI / .EPS / .SVG) untuk logo, format layered (.PSD) untuk manipulasi gambar, format PDF Print-Ready 300DPI untuk kebutuhan cetak, serta format digital web/sosmed (.PNG transparan & .JPG kualitas maksimal)."
+      },
+      {
+        "q": "Apakah hasil desain dan manipulasi gambar memiliki lisensi komersial penuh?",
+        "a": "Ya, 100%. Seluruh hak cipta komersial diserahkan sepenuhnya kepada Anda tanpa royalti tambahan. Anda bebas menggunakannya untuk promosi, cetak kemasan, iklan berbayar, maupun kebutuhan korporat."
+      },
+      {
+        "q": "Bagaimana alur pembayaran untuk proyek ini?",
+        "a": "Pembayaran dilakukan secara aman dan transparan dengan sistem termin: DP (Down Payment) 50% di awal setelah brief disepakati, dan pelunasan 50% setelah seluruh desain final disetujui sebelum penyerahan master file resolusi tinggi."
+      }
+    ]
+  },
+  "team": [
+    {
+      "id": "team-1",
+      "name": "ALIF H",
+      "role": "Founder, Owner & Creative Director",
+      "category": "leadership",
+      "photo": "/api/files/ALIF-portfolio/uploads/d599a16e-5e99-4c17-93ee-8ba7a8fcba3e.webp",
+      "bio": "Memimpin arah visual strategis UnForeSeen Studio. Menggabungkan psikologi konsumen dan estetika desain grafis berstandar global untuk membangun ekosistem visual brand yang berdaya konversi tinggi.",
+      "experience": "3+ Tahun Pengalaman",
+      "skills": [
+        "Brand Strategy",
+        "Visual Identity",
+        "Wireframe Design",
+        "Creative Direction"
+      ],
+      "instagram": "https://instagram.com/",
+      "linkedin": "https://linkedin.com",
+      "isLeader": true
+    },
+    {
+      "id": "team-2",
+      "name": "Isnaini H",
+      "role": "Lead Brand Identity",
+      "category": "Sosial media Spesialist",
+      "photo": "/api/files/ALIF-portfolio/uploads/0c9ac1ec-7ea4-49c7-af28-b81559ea0ec0.webp",
+      "bio": "Spesialis perancangan tren sosmed. Berpengalaman menangani commercial product, strategi manajemen peforma akun, copywriter, dan brand gaya hidup.",
+      "experience": "1+ Tahun Pengalaman",
+      "skills": [
+        "Interaktif Prototype",
+        "Short-Form Video Ads",
+        "Typography System",
+        "Copywriter Sosmed"
+      ],
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com",
+      "isLeader": false
+    },
+    {
+      "id": "team-3",
+      "name": "Yoga P",
+      "role": "Senior Commercial Drone Pilot",
+      "category": "Pilot Drone Spesialist",
+      "photo": "/api/files/ALIF-portfolio/uploads/5f7a22cd-b5ad-411d-84d7-f9af878ed7fb.webp",
+      "bio": "Pilot drone komersial studio. fashion lookbook, dan aerial cinematography 4K.",
+      "experience": "1+ Tahun Pengalaman",
+      "skills": [
+        "Pilot Drone Profesional",
+        "Commercial Video"
+      ],
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com",
+      "isLeader": false
+    },
+    {
+      "id": "team-4",
+      "name": "Nabila Putri",
+      "role": "Architect & Interaction Designer",
+      "category": "ui-ux",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop",
+      "bio": "Fokus pada struktur wireframe presisi tinggi di Figma, riset user flow, dan desain antarmuka digital berbasis konversi yang siap diserahterimakan ke tim developer.",
+      "experience": "3+ Tahun Pengalaman",
+      "skills": [
+        "Figma Design System",
+        "Interactive Prototype",
+        "User Flow Mapping",
+        "Mobile UI Kit"
+      ],
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com",
+      "isLeader": false
+    },
+    {
+      "id": "team-5",
+      "name": "Farhan Ramadhan",
+      "role": "Motion Designer & Kinetic Video Editor",
+      "category": "motion",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=600&auto=format&fit=crop",
+      "bio": "Menciptakan animasi bumper logo kinetik, motion ads promosi media sosial, dan short-form video komersial dengan ritme dinamis yang memikat perhatian audiens.",
+      "experience": "3+ Tahun Pengalaman",
+      "skills": [
+        "Kinetic Typography",
+        "After Effects",
+        "Short-Form Video Ads",
+        "Sound Design"
+      ],
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com",
+      "isLeader": false
+    }
+  ],
+  "payment": {
+    "qris_image": "/api/files/ALIF-portfolio/uploads/b4d71c70-14f0-48f0-be40-249c60ed0441.webp",
+    "merchant_name": "UNFORESEEN STUDIO",
+    "account_name": "UNFORESEEN STUDIO",
+    "city": "PAYMENT QRIS",
+    "nmid": "ID102029384756",
+    "badge": "PEMBAYARAN RESMI QRIS NASIONAL & SUPPORT",
+    "title": "Pusat Pembayaran & Support QRIS",
+    "subtitle": "Scan kode QRIS resmi di bawah ini menggunakan aplikasi M-Banking atau E-Wallet pilihan Anda untuk pelunasan proyek, DP invoice, atau memberikan tip apresiasi.",
+    "notes": "Mendukung seluruh M-Banking (BCA, Mandiri, BRI, BNI, CIMB, Permata, Jago) & E-Wallet (GoPay, OVO, DANA, ShopeePay, LinkAja).",
+    "wa_confirm_text": "Halo UnForeSeen Studio, saya ingin konfirmasi bahwa saya telah melakukan transaksi via QRIS. Berikut saya lampirkan bukti pembayaran/struk transfer. Terima kasih!"
+  },
+  "projects": [
+    {
+      "id": "3a669b32-c46d-4112-a7ae-2e8797f56ded",
+      "code": "PRJ-TA4Q-2026",
+      "title": "Rebranding  Logo Asuransi",
+      "clientName": "PT Asuransi Kesehatan",
+      "clientWhatsapp": "-",
+      "packageName": "Brand Stater Kit",
+      "startDate": "8 Oktober 2026",
+      "estimatedFinish": "1 Hari Kerja",
+      "currentStep": 2,
+      "statusLabel": "2. Konsep & Eksplorasi Awal",
+      "totalPrice": "Rp 250.000",
+      "depositPaid": "Rp 50.000",
+      "remainingPayment": "Rp 1.750.000",
+      "isPaidOff": false,
+      "briefing": {
+        "visualStyle": "Minimalist Modern & Premium",
+        "targetAudience": "Eksekutif Muda & Komunitas Kreatif",
+        "colorPalette": [
+          "#1D4A2F (Deep Forest Green)",
+          "#F5B301 (Warm Gold)"
+        ],
+        "deliverables": [
+          "Vector Logo (AI, EPS)",
+          "PNG 300DPI",
+          "Brand Guidelines"
+        ],
+        "history": [
+          {
+            "date": "8/10/2026",
+            "note": "Proyek dibuat oleh Admin."
+          }
+        ]
+      },
+      "drafts": [],
+      "messages": [
+        {
+          "id": "msg-1791395259949",
+          "sender": "Admin Studio",
+          "role": "admin",
+          "time": "Baru saja",
+          "text": "Proyek telah dibuat. Silakan periksa briefing dan pantau progres pengerjaan di sini."
+        }
+      ]
+    },
+    {
+      "id": "prj-demo-1",
+      "code": "PRJ-UF-2026",
+      "title": "Brand Identity & Social Media Visual System",
+      "clientName": "PT Artisan Kopi Nusantara",
+      "clientWhatsapp": "6281234567890",
+      "packageName": "Brand Identity Full Suite",
+      "startDate": "24 September 2026",
+      "estimatedFinish": "15 Oktober 2026",
+      "currentStep": 5,
+      "statusLabel": "5. Pelunasan & Serah Terima",
+      "totalPrice": "Rp 3.500.000",
+      "depositPaid": "Rp 1.750.000",
+      "remainingPayment": "Rp 1.750.000",
+      "isPaidOff": true,
+      "briefing": {
+        "visualStyle": "Minimalist Modern & Premium (Elegan, Eksklusif)",
+        "targetAudience": "Eksekutif Muda 25-40 Tahun",
+        "colorPalette": [
+          "#1D4A2F (Deep Forest Green)",
+          "#F5B301 (Warm Gold)"
+        ],
+        "deliverables": [
+          "Vector Logo (AI, EPS)",
+          "PNG 300DPI",
+          "Brand Guidelines"
+        ],
+        "history": [
+          {
+            "date": "24 Sep 2026, 14:20",
+            "note": "Briefing awal diserahkan oleh Klien via Portal."
+          },
+          {
+            "date": "25 Sep 2026, 09:15",
+            "note": "Penambahan preferensi warna gold diganti ke aksen warm gold."
+          },
+          {
+            "date": "7 Okt 2026",
+            "time": "18.00",
+            "note": "Briefing diperbarui oleh Test Admin: Gaya \"Minimalist Modern & Premium (Elegan, Eksklusif)\""
+          }
+        ],
+        "brandName": "Brand Identity & Social Media Visual System",
+        "tagline": "",
+        "notes": ""
+      },
+      "drafts": [
+        {
+          "id": "draft-1",
+          "name": "Konsep 01 - Monogram Simetris & Typo Serif Modern",
+          "version": "Draft v1.2",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+          "description": "Eksplorasi logo monogram daun kopi dan biji geometri dengan sentuhan modern mewah."
+        },
+        {
+          "id": "draft-2",
+          "name": "Konsep 02 - Organic Minimalist Emblem",
+          "version": "Draft v1.1",
+          "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+          "description": "Emblem lingkaran ramah alam yang cocok untuk stempel cup, kemasan pouch, dan feed media sosial."
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg-1",
+          "sender": "Studio Art Director (UnForeSeen)",
+          "role": "admin",
+          "time": "26 Sep 2026, 11:30",
+          "text": "Halo Kak! Kami telah mengunggah 2 eksplorasi draft awal di bawah. File yang ditampilkan memiliki watermark keamanan sistem. Silakan diperiksa dan beri kami tanggapan ya!"
+        },
+        {
+          "id": "msg-2",
+          "sender": "PT Artisan Kopi (Klien)",
+          "role": "client",
+          "time": "26 Sep 2026, 14:15",
+          "text": "Terima kasih tim! Kami sangat menyukai Konsep 01, namun pada bagian lengkungan monogram apakah bisa dibuat sedikit lebih tebal agar lebih kontras di media cetak kecil?"
+        },
+        {
+          "id": "msg-3",
+          "sender": "Studio Designer",
+          "role": "admin",
+          "time": "27 Sep 2026, 10:05",
+          "text": "Sudah kami revisi pada versi Draft v1.2! Ketebalan stroke dinaikkan 20% dan proporsi typografi sudah disesuaikan. Mohon dicek kembali."
+        },
+        {
+          "id": "msg-1791394978989",
+          "sender": "Klien (Anda)",
+          "role": "client",
+          "time": "17.42",
+          "text": "p"
+        },
+        {
+          "id": "briefing-1791396023836",
+          "sender": "Klien (Form Briefing)",
+          "role": "client",
+          "time": "18.00",
+          "text": "[PEMBARUAN BRIEFING]: Kebutuhan desain diperbarui (Gaya: Minimalist Modern & Premium (Elegan, Eksklusif), Target: Eksekutif Muda 25-40 Tahun)."
+        }
+      ]
+    }
+  ],
+  "portfolioCategories": [
+    "Design Grafis",
+    "Motion Grafis",
+    "Editing Komersil",
+    "Brand Identity",
+    "Visual Event",
+    "Illustration & Print",
+    "Wireframe Design"
+  ]
+}

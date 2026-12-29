@@ -1,0 +1,248 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ========================================================================= */
+/* 🎨 [PANDUAN UBAH WARNA] - PALET WARNA TEMA UTAMA (LIGHT & DARK MODE)      */
+/* Ubah kode HEX atau HSL di bawah ini untuk mengubah warna seluruh website */
+/* ========================================================================= */
+
+@layer base {
+  :root,
+  .light {
+    /* 🎨 TEMA UTAMA: PURE WHITE & PREMIUM LIGHT GLASS */
+    --background: 0 0% 100%;             /* Pure White: #FFFFFF */
+    --foreground: 240 10% 10%;           /* Deep Slate Charcoal: #18181B */
+    --card: 0 0% 100%;                  /* Translucent Light Base */
+    --card-foreground: 240 10% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+    --primary: 145 44% 20%;             /* Rich Studio Emerald: #1D4A2F */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 145 15% 94%;
+    --secondary-foreground: 145 44% 20%;
+    --muted: 145 15% 95%;
+    --muted-foreground: 240 5% 45%;
+    --accent: 43 100% 48%;               /* ✨ Emas Aksen UnForeSeen: #F5B301 */
+    --accent-foreground: 240 10% 10%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 0% / 0.08;            /* Hairline Light Border */
+    --input: 0 0% 0% / 0.10;
+    --ring: 145 44% 20%;
+    --radius: 0.85rem;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    overflow: auto;
+    background-color: #FFFFFF;
+    color: #18181B;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::selection {
+    background: #F5B301;
+    color: #18181B;
+  }
+}
+
+/* ========================================================================= */
+/* 🔤 [PANDUAN UKURAN & JENIS FONT]                                           */
+/* Font styling & Typography hierarchy                                       */
+/* ========================================================================= */
+.font-display {
+  font-family: "Syne", sans-serif;
+}
+
+.font-mono-alt {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.font-sig {
+  font-family: "Caveat", cursive;
+}
+
+/* ========================================================================= */
+/* 💎 [GLASSMORPHISM UTILITIES - TRANSPARENT FROSTED LIGHT GLASS SYSTEM]    */
+/* ========================================================================= */
+/* 💎 [GLASSMORPHISM UTILITIES - TRANSPARENT FROSTED LIGHT GLASS SYSTEM]    */
+/* ========================================================================= */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.80);
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.05), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.48);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.70);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.04);
+  transition: all 0.25s ease-out;
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.75);
+  border-color: rgba(29, 74, 47, 0.35);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.60);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  color: #18181B;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.glass-input:focus {
+  border-color: #1D4A2F;
+  box-shadow: 0 0 0 2px rgba(29, 74, 47, 0.15);
+  background: rgba(255, 255, 255, 0.80);
+}
+
+.glass-button {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.60);
+  color: #18181B;
+  transition: all 0.2s ease;
+}
+
+.glass-button:hover {
+  background: rgba(255, 255, 255, 0.70);
+  border-color: rgba(29, 74, 47, 0.35);
+}
+
+/* Ambient Design Canvas & Subtle Creative Grid for White Theme */
+.design-canvas-bg {
+  background-color: #FFFFFF;
+  background-image: 
+    radial-gradient(at 15% 15%, rgba(29, 74, 47, 0.09) 0px, transparent 55%),
+    radial-gradient(at 85% 20%, rgba(245, 179, 1, 0.14) 0px, transparent 50%),
+    radial-gradient(at 50% 60%, rgba(29, 74, 47, 0.07) 0px, transparent 60%),
+    radial-gradient(at 80% 85%, rgba(245, 179, 1, 0.10) 0px, transparent 55%),
+    linear-gradient(to right, rgba(29, 74, 47, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 74, 47, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+/* Radiant Green Gradient for Buttons, Tabs, Kolom Accent */
+.gradient-green-bg {
+  background: linear-gradient(135deg, #123320 0%, #1D4A2F 50%, #296542 100%);
+}
+
+.gradient-green-bg-hover:hover {
+  background: linear-gradient(135deg, #173E27 0%, #235838 50%, #30754D 100%);
+}
+
+/* Green & Gold Gradient Text Utility */
+.gradient-green-text {
+  background: linear-gradient(135deg, #1D4A2F 0%, #153823 50%, #D49B00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Column Card with Design Frosted Blur & Hairline Border */
+.column-card-design {
+  background: rgba(255, 255, 255, 0.50);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04), inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+/* Studio Design Blur Auras (Optimized for 60fps on mobile & desktop) */
+.design-blur-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(60px);
+  pointer-events: none;
+  transform: translate3d(0, 0, 0);
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+@media (max-width: 768px) {
+  .design-blur-orb {
+    filter: blur(24px);
+    opacity: 0.5;
+    will-change: auto;
+  }
+}
+
+/* Page Transition & Smooth Enter Animations - Pure Opacity (Preserves fixed navbar) */
+@keyframes pageFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-page-enter {
+  animation: pageFadeIn 0.2s ease-out forwards;
+}
+
+/* Smooth GPU Acceleration Utility */
+.gpu-smooth {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+/* Reduced Motion for sensitive devices */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle Film Grain */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-reverse 36s linear infinite;
+}
